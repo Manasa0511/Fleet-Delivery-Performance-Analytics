@@ -110,5 +110,5 @@ Through this project I gained hands-on experience on creating the pipeline using
 ## 👩‍💻Author
 
 **Manasa** 
-GitHub:🔗
-LinkedIn:🔗
+GitHub: https://github.com/Manasa0511
+LinkedIn: https://www.linkedin.com/in/maruvada-manasa/
